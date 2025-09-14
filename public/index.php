@@ -12,6 +12,7 @@ use Application\Hello;
 </head>
 <body>
     <h1>PHP & Mysql</h1>
+    <h2>Hibrael</h2>
     <p><?= Hello::message() ?></p>
 </body>
 </html>
