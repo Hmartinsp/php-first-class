@@ -26,12 +26,13 @@ function verificarSituacao($m) {
     <button type="submit">Calcular Média</button>
 </form>
 <?php
-$m=0;
+
 if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $n1 = $_POST['n1'];
     $n2 = $_POST['n2'];
     $n3 = $_POST['n3'];
  echo" A media deste aluno é de " .calcularMedia($n1,$n2,$n3);
+ $m= calcularMedia($n1,$n2,$n3);
  echo " <br> Este aluno esta " .verificarSituacao($m);}
  
 
